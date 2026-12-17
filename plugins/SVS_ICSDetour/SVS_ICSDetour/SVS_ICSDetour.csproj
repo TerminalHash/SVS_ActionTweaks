@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net6.0</TargetFramework>
+		<OutputType>Library</OutputType>
+		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+		<AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+		<Nullable>enable</Nullable>
+		<LangVersion>latest</LangVersion>
+		<RestoreAdditionalProjectSources>
+			https://api.nuget.org/v3/index.json;
+			https://nuget.bepinex.dev/v3/index.json;
+			https://nuget.samboy.dev/v3/index.json
+		</RestoreAdditionalProjectSources>
+		<RootNamespace>SVS_ICSDetour</RootNamespace>
+		<AssemblyName>SVS_ICSDetour</AssemblyName>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="BepInEx.Unity.IL2CPP" Version="6.0.0-be.785" />
+		<PackageReference Include="UnityEngine.Modules" Version="6000.6.0-alpha.5" />
+		<PackageReference Include="IllusionLibs.SamabakeScramble.AllPackages" Version="2025.10.8.2" />
+	</ItemGroup>
+</Project>
